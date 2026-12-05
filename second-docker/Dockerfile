@@ -1,3 +1,3 @@
-FROM alpine:3.21.3
+FROM alpine:3.25.0
 
 CMD ["/bin/sh"]
