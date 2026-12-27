@@ -52,7 +52,7 @@ oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 # Pull the Java base image for ARM64 (M1 Mac)
 oci.pull(
     name = "java_base",
-    digest = "sha256:77f5f0e6785c980f9de908bb3adacbbc47f89eec6e40d073cb1cacaa6bc13faf",
+    digest = "sha256:cd749929abe2abea8e66b69b78caa16d11294a4289aa2432bb1d5cf7c5fbbe9b",
     image = "amazoncorretto",
     platforms = [
         "linux/amd64",
